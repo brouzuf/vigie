@@ -1,0 +1,6 @@
+#!/bin/bash
+# Sylvain Prado <brouzuf@gmail.com>
+
+# pip install poetry poetry-plugin-export
+poetry update
+poetry export --without-hashes --format=requirements.txt > requirements.txt
